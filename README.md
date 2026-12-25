@@ -1,3 +1,11 @@
+<!-- 門面開始 -->
+<p align="center"><a href="#畫面"><img src="docs/cover.webp" alt="小店員工與股東系統：打卡完，薪水就算好了" width="100%"></a></p>
+
+<p align="center"><a href="#畫面"><img alt="先看畫面" src="https://img.shields.io/badge/%E2%96%B6%20%E5%85%88%E7%9C%8B%E7%95%AB%E9%9D%A2-a4541a?style=for-the-badge"></a> <a href="https://line.me/ti/p/xzHT2IywOM"><img alt="加 LINE 問" src="https://img.shields.io/badge/%F0%9F%92%AC%20%E5%8A%A0%20LINE%20%E5%95%8F%E6%9E%97%E5%85%B6%E8%A1%9E-06C755?style=for-the-badge"></a> <a href="LICENSE"><img alt="Apache-2.0 授權" src="https://img.shields.io/badge/%E5%85%8D%E8%B2%BB%E9%96%8B%E6%BA%90%20Apache_2.0-5d667a?style=for-the-badge"></a></p>
+
+<p align="center"><sub>Attendance, Labor-Standards-Act payroll, expenses and a shareholder site for small shops.</sub></p>
+<!-- 門面結束 -->
+
 # tw-shop-staff｜台灣小店的員工＋股東系統
 
 給台灣的便當店、飲料店、早餐店、美髮美甲、零售門市用的**員工系統**和**股東帳務網站**。
@@ -10,6 +18,14 @@
 > 本專案的計薪規則是依勞基法整理的**預設值**，原則上仍請依勞動部最新公告與你的實際情況自行核對，必要時請洽勞工主管機關或專業人士。股東頁是內部管理用試算，不能取代會計師簽證的財務報表與報稅資料。
 
 ---
+
+<!-- 畫面開始 -->
+## 畫面
+
+<table><tr><td width="76%"><img src="docs/shot-desktop.webp" alt="電腦版畫面"></td><td width="24%"><img src="docs/shot-mobile.webp" alt="手機版畫面"></td></tr></table>
+
+<sub>畫面裡的店名、人名、地址、電話都是示範資料。</sub>
+<!-- 畫面結束 -->
 
 ## 功能
 
